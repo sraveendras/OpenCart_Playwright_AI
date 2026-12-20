@@ -2,7 +2,7 @@ import { test, expect } from '../../fixtures/pageFixtures';
 import { RandomDataUtil } from '../../utils/dataGenerator';
 import { Helper } from '../../utils/helper';
 
-test('End-to-end shopping flow @master @sanity @regression @web', async ({
+test('End-to-end shopping flow @master @e2e @sanity @regression @web', async ({
     homePage,
     loginPage,
     logoutPage,
