@@ -6,7 +6,7 @@
 #  Dependencies 
 node_modules/
 docker-compose.yml
-docker.entrypoint.sh
+docker-entrypoint.sh
 Dockerfile
 dockerignore
 
