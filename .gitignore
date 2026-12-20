@@ -5,6 +5,10 @@
 
 #  Dependencies 
 node_modules/
+docker-compose.yml
+docker.entrypoint.sh
+Dockerfile
+dockerignore
 
 
 # Environment & secrets 
